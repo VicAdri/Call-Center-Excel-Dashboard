@@ -1,0 +1,102 @@
+{
+  "calls": 32941,
+  "period": "2020-10-01 to 2020-10-31",
+  "avg_duration_min": 25.02,
+  "csat_responses": 12271,
+  "csat_response_rate_pct": 37.3,
+  "avg_csat": 5.55,
+  "sentiment": {
+    "Negative": 11063,
+    "Neutral": 8754,
+    "Very Negative": 6026,
+    "Positive": 3928,
+    "Very Positive": 3170
+  },
+  "sentiment_pct": {
+    "Negative": 33.6,
+    "Neutral": 26.6,
+    "Very Negative": 18.3,
+    "Positive": 11.9,
+    "Very Positive": 9.6
+  },
+  "reason": {
+    "Billing Question": 23462,
+    "Payments": 4749,
+    "Service Outage": 4730
+  },
+  "reason_pct": {
+    "Billing Question": 71.2,
+    "Payments": 14.4,
+    "Service Outage": 14.4
+  },
+  "channel": {
+    "Call-Center": 10639,
+    "Chatbot": 8256,
+    "Email": 7470,
+    "Web": 6576
+  },
+  "sla": {
+    "Within SLA": 20625,
+    "Below SLA": 8148,
+    "Above SLA": 4168
+  },
+  "sla_pct": {
+    "Within SLA": 62.6,
+    "Below SLA": 24.7,
+    "Above SLA": 12.7
+  },
+  "call_center": {
+    "Los Angeles/CA": 13734,
+    "Baltimore/MD": 11012,
+    "Chicago/IL": 5419,
+    "Denver/CO": 2776
+  },
+  "top_states": {
+    "California": 3631,
+    "Texas": 3572,
+    "Florida": 2834,
+    "New York": 1786,
+    "Virginia": 1164
+  },
+  "bottom_states": {
+    "Maine": 16,
+    "Vermont": 14,
+    "Wyoming": 11
+  },
+  "negative_share_pct": 51.9,
+  "positive_share_pct": 21.5,
+  "within_sla_by_center_pct": {
+    "Baltimore/MD": 62.3,
+    "Chicago/IL": 62.0,
+    "Denver/CO": 62.7,
+    "Los Angeles/CA": 63.1
+  },
+  "csat_by_center": {
+    "Baltimore/MD": 5.56,
+    "Chicago/IL": 5.48,
+    "Denver/CO": 5.62,
+    "Los Angeles/CA": 5.55
+  },
+  "csat_by_sla": {
+    "Above SLA": 5.62,
+    "Below SLA": 5.56,
+    "Within SLA": 5.53
+  },
+  "negative_share_by_reason_pct": {
+    "Billing Question": 51.9,
+    "Payments": 52.4,
+    "Service Outage": 51.4
+  },
+  "negative_share_by_sla_pct": {
+    "Above SLA": 52.1,
+    "Below SLA": 51.8,
+    "Within SLA": 51.9
+  },
+  "busiest_day_oct1_30": {
+    "2020-10-21": 1170
+  },
+  "quietest_day_oct1_30": {
+    "2020-10-07": 1045
+  },
+  "calls_on_oct31": 1
+}
