@@ -58,7 +58,7 @@ Synthetic call-centre dataset (*Real World Fake Data*, 2020), 32,941 rows × 13 
 
 ## Approach
 
-1. **Clean and prepare** in Excel (data sheet `Call Center Data`).
+1. **Load** the raw data into the `Call Center Data` sheet as the single source for every pivot.
 2. **Summarise** with pivot tables for sentiment, reason, channel, call centre, SLA, day and state (exported in [`data/processed/pivot_summary.csv`](data/processed/pivot_summary.csv)).
 3. **Dashboard** sheet with slicers and charts answering the five questions.
 4. **Verify** with [`scripts/analysis.py`](scripts/analysis.py), which recomputes the figures and saves [`reports/metrics.json`](reports/metrics.json) and the charts above.
